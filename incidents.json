@@ -1,0 +1,8 @@
+[
+  {
+    "id": "INC001",
+    "title": "Server down",
+    "severity": "critical",
+    "status": "closed"
+  }
+]
